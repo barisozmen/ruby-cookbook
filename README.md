@@ -51,6 +51,16 @@ A comprehensive collection of Ruby code examples and recipes for common programm
 - [Design Patterns](patterns/design_patterns.rb) - Common design patterns in Ruby
 - [Regular Expressions](patterns/regex.rb) - Regex patterns and matching
 
+### ActiveSupport Examples
+- [Core Extensions](activesupport/core_extensions.rb) - String, Array, Hash, and Object extensions
+- [Time & Date Extensions](activesupport/time_extensions.rb) - Temporal manipulation and time zones
+- [Concern Examples](activesupport/concern_examples.rb) - Modular design with ActiveSupport::Concern
+- [Caching & Memoization](activesupport/caching_examples.rb) - Performance optimization patterns
+- [Serialization](activesupport/serialization_examples.rb) - JSON, XML, and custom data formats
+- [Inflector & String Manipulation](activesupport/inflector_examples.rb) - Text processing and inflection
+- [Notifications & Instrumentation](activesupport/notifications_examples.rb) - Event-driven architecture
+- [Advanced Patterns](activesupport/advanced_patterns.rb) - Elegant patterns combining multiple features
+
 ## Usage
 
 Each file is a standalone Ruby script with examples. Run any file directly:
@@ -58,7 +68,24 @@ Each file is a standalone Ruby script with examples. Run any file directly:
 ```bash
 ruby basics/strings.rb
 ruby oop/classes.rb
+ruby activesupport/core_extensions.rb
 ```
+
+### ActiveSupport Examples
+
+The ActiveSupport examples demonstrate elegant Ruby patterns following the Rails doctrine:
+
+- **Optimize for programmer happiness** - Code that's a joy to read and write
+- **Exalt beautiful code** - Patterns that showcase Ruby's expressiveness
+- **Convention over configuration** - Sensible defaults that work out of the box
+- **The menu is omakase** - Curated, opinionated choices that work well together
+
+Each example includes:
+- Comprehensive demonstrations of ActiveSupport features
+- Real-world patterns and use cases
+- Elegant code that follows Rails conventions
+- Performance considerations and best practices
+- Error handling and edge cases
 
 ## Installation
 
