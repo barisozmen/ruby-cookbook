@@ -14,6 +14,19 @@ gem 'nokogiri', '~> 1.15'
 gem 'sqlite3', '~> 1.6'
 gem 'activerecord', '~> 7.0'
 
+# ActiveSupport and Rails ecosystem
+gem 'activesupport', '~> 7.0'
+gem 'actionview', '~> 7.0'
+gem 'actionpack', '~> 7.0'
+
+# Additional elegant Ruby libraries
+gem 'dry-rb', '~> 1.0'
+gem 'rom-rb', '~> 5.0'
+gem 'hanami-utils', '~> 2.0'
+gem 'virtus', '~> 2.0'
+gem 'ice_nine', '~> 0.11'
+gem 'concurrent-ruby', '~> 1.2'
+
 # Utilities
 gem 'dotenv', '~> 2.8'
 gem 'pry', '~> 0.14'
